@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMA — Local Fashion</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">LUMA</a>
+      <ul class="nav-menu">
+        <li><a href="#" data-nav-filter="collection">Bộ sưu tập</a></li>
+        <li><a href="#" data-nav-filter="nam">Nam</a></li>
+        <li><a href="#" data-nav-filter="nu">Nữ</a></li>
+        <li><a href="about.html">Về chúng tôi</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="nav-icon-btn" id="favorite-btn" aria-label="Yêu thích">
+          ❤️
+          <span class="nav-badge" id="favorite-badge">0</span>
+        </button>
+        <button type="button" class="nav-icon-btn" id="cart-btn" aria-label="Giỏ hàng">
+          🛒
+          <span class="nav-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu">
+      <ul>
+        <li><a href="#" data-nav-filter="collection">Bộ sưu tập</a></li>
+        <li><a href="#" data-nav-filter="nam">Nam</a></li>
+        <li><a href="#" data-nav-filter="nu">Nữ</a></li>
+        <li><a href="about.html">Về chúng tôi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ERROR MODAL -->
+  <div class="error-modal-overlay" id="error-modal-overlay"></div>
+  <div class="error-modal" id="error-modal" role="alertdialog" aria-modal="true" aria-labelledby="error-modal-title">
+    <div class="error-modal-content">
+      <h2 class="error-modal-title" id="error-modal-title">Lỗi hệ thống</h2>
+      <p class="error-modal-body" id="error-modal-body"></p>
+      <button type="button" class="error-modal-close" id="error-modal-close">Đóng / Quay về trang chủ</button>
+    </div>
+  </div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Giỏ hàng</h3>
+      <button type="button" class="cart-close" id="cart-close" aria-label="Đóng giỏ hàng">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p class="cart-total" id="cart-total">Tổng tiền: 0đ</p>
+    </div>
+  </aside>
+
+  <!-- HERO CAROUSEL -->
+  <section class="hero hero-slider" aria-label="Banner bộ sưu tập">
+    <div class="hero-slides" id="hero-slides">
+      <div class="hero-slide active" data-tag="Spring / Summer 2026" data-title="BST NEW ARRIVALS 2026">
+        <img
+          src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1920&q=85&auto=format&fit=crop"
+          alt="Bộ sưu tập xuân hè LUMA"
+          class="hero-slide-img"
+        />
+        <div class="hero-slide-overlay"></div>
+      </div>
+      <div class="hero-slide" data-tag="Essential Wardrobe" data-title="PHONG CÁCH TỐI GIẢN">
+        <img
+          src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&q=85&auto=format&fit=crop"
+          alt="Phong cách tối giản LUMA"
+          class="hero-slide-img"
+        />
+        <div class="hero-slide-overlay"></div>
+      </div>
+      <div class="hero-slide" data-tag="Autumn / Winter" data-title="THU ĐÔNG — PASTEL MINIMAL">
+        <img
+          src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1920&q=85&auto=format&fit=crop"
+          alt="Bộ sưu tập thu đông LUMA"
+          class="hero-slide-img"
+        />
+        <div class="hero-slide-overlay"></div>
+      </div>
+    </div>
+    <button type="button" class="hero-arrow hero-arrow-prev" id="hero-prev" aria-label="Ảnh trước">‹</button>
+    <button type="button" class="hero-arrow hero-arrow-next" id="hero-next" aria-label="Ảnh sau">›</button>
+    <div class="hero-dots" id="hero-dots"></div>
+    <div class="hero-content">
+      <p class="hero-label">LUMA Fashion</p>
+      <h1 class="hero-title">Mặc đơn giản.<br /><em>Sống có chủ đích.</em></h1>
+      <div class="hero-slide-caption">
+        <p class="hero-slide-tag" id="hero-slide-tag">Spring / Summer 2026</p>
+        <h2 class="hero-slide-title" id="hero-slide-title">BST NEW ARRIVALS 2026</h2>
+      </div>
+      <a href="#search-section" class="hero-cta">Khám phá ngay</a>
+    </div>
+    <div class="hero-scroll-hint">↓</div>
+  </section>
+
+  <!-- AI SEARCH SECTION -->
+  <section class="search-section" id="search-section">
+    <div class="search-inner">
+      <div class="search-label">
+        <span class="label-dot"></span>
+        AI Search — tìm kiếm bằng ngôn ngữ tự nhiên
+      </div>
+      <div class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          class="search-input"
+          placeholder='Ví dụ: "hoodie nam màu đen dưới 500k"'
+          autocomplete="off"
+        />
+        <button class="search-btn" id="search-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          Tìm kiếm
+        </button>
+      </div>
+      <div class="search-tags">
+        <span class="tag suggestion-tag" data-query="áo thun nam màu trắng">Áo thun nam trắng</span>
+        <span class="tag suggestion-tag" data-query="quần jean nữ dưới 450k">Quần jean nữ</span>
+        <span class="tag suggestion-tag" data-query="hoodie nam màu đen">Hoodie nam đen</span>
+        <span class="tag suggestion-tag" data-query="áo khoác cao cấp">Áo khoác cao cấp</span>
+        <span class="tag suggestion-tag" data-query="đồ rẻ dưới 250k">Đồ rẻ dưới 250k</span>
+      </div>
+      <div class="search-result-info" id="resultInfo"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section class="products-section">
+    <div class="products-inner">
+      <div class="section-header">
+        <h2 class="section-title" id="sectionTitle">Sản phẩm nổi bật</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state" id="emptyState" style="display:none;">
+        <p>Không tìm thấy sản phẩm phù hợp.</p>
+        <span>Thử tìm với từ khoá khác.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">LUMA</div>
+        <p>Thời trang tối giản cho người sống có chủ đích.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Sản phẩm</h4>
+          <ul>
+            <li><a href="#" data-nav-filter="nam">Nam</a></li>
+            <li><a href="#" data-nav-filter="nu">Nữ</a></li>
+            <li><a href="#" data-nav-filter="collection">Bộ sưu tập</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <ul>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li><a href="about.html">Liên hệ</a></li>
+            <li><a href="index.html">Trang chủ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 LUMA. Đồ án minh hoạ — AI Search System.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Quay lại đầu trang">↑</button>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/errorModal.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/render.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/backToTop.js"></script>
+  <script src="../js/heroSlider.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

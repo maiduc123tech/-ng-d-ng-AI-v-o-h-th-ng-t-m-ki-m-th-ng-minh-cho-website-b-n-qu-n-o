@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi tiết sản phẩm — LUMA</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">LUMA</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" data-nav-filter="collection">Bộ sưu tập</a></li>
+        <li><a href="index.html" data-nav-filter="nam">Nam</a></li>
+        <li><a href="index.html" data-nav-filter="nu">Nữ</a></li>
+        <li><a href="about.html">Về chúng tôi</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="nav-icon-btn" id="favorite-btn" aria-label="Yêu thích">
+          ❤️
+          <span class="nav-badge" id="favorite-badge">0</span>
+        </button>
+        <button type="button" class="nav-icon-btn" id="cart-btn" aria-label="Giỏ hàng">
+          🛒
+          <span class="nav-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Bộ sưu tập</a></li>
+        <li><a href="index.html">Nam</a></li>
+        <li><a href="index.html">Nữ</a></li>
+        <li><a href="about.html">Về chúng tôi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="error-modal-overlay" id="error-modal-overlay"></div>
+  <div class="error-modal" id="error-modal" role="alertdialog" aria-modal="true" aria-labelledby="error-modal-title">
+    <div class="error-modal-content">
+      <h2 class="error-modal-title" id="error-modal-title">Lỗi hệ thống</h2>
+      <p class="error-modal-body" id="error-modal-body"></p>
+      <button type="button" class="error-modal-close" id="error-modal-close">Đóng / Quay về trang chủ</button>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Giỏ hàng</h3>
+      <button type="button" class="cart-close" id="cart-close" aria-label="Đóng giỏ hàng">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p class="cart-total" id="cart-total">Tổng tiền: 0đ</p>
+    </div>
+  </aside>
+
+  <main class="product-detail-page">
+    <div class="product-detail-inner" id="product-detail">
+      <div class="product-detail-loading">Đang tải sản phẩm...</div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">LUMA</div>
+        <p>Thời trang tối giản cho người sống có chủ đích.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Sản phẩm</h4>
+          <ul>
+            <li><a href="index.html">Bộ sưu tập</a></li>
+            <li><a href="index.html">Nam</a></li>
+            <li><a href="index.html">Nữ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <ul>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li><a href="index.html">Trang chủ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 LUMA. Đồ án minh hoạ — AI Search System.</p>
+    </div>
+  </footer>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/errorModal.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/productDetail.js"></script>
+</body>
+</html>
